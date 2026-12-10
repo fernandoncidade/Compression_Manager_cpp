@@ -1,0 +1,65 @@
+LICENÇA DE USO DE USUÁRIO FINAL (EULA) — COMPRESSION MANAGER
+Versão 2026.12.1.0, 1 de dezembro de 2026
+
+Copyright (c) 2025-2026 Fernando Nillsson Cidade. Todos os direitos reservados.
+
+AVISO DE DUPLO LICENCIAMENTO, SUBSTITUIÇÃO DO SALT E INDEPENDÊNCIA DA MICROSOFT:
+1. Os termos deste Contrato de Licença de Usuário Final (EULA) aplicam-se EXCLUSIVAMENTE ao pacote binário pré-compilado, empacotado e assinado digitalmente distribuído oficialmente pelo autor na Microsoft Store (Edição Standard) e nos canais oficiais do COMPRESSION MANAGER.
+2. SUBSTITUIÇÃO EXPRESSA DO SALT (ADA Seção 4.i): Para aquisições via Microsoft Store, nos termos da Seção 4.i do Microsoft Store App Developer Agreement (ADA), este EULA SUBSTITUI expressamente os Termos de Licença Padrão para Aplicativos da Microsoft Store (SALT), assegurando total compatibilidade com as licenças GNU LGPLv3 (Qt 6.12.0) e GNU LGPLv2.1+ (7-Zip). Prevalecem, em qualquer hipótese, os direitos mínimos obrigatórios de proteção ao consumidor previstos na legislação aplicável.
+3. O código-fonte completo em C++23 e Qt 6.12.0 deste projeto é público no GitHub sob a Licença GNU Affero General Public License v3 (GNU AGPLv3, SPDX: AGPL-3.0-only), garantindo ampla liberdade para estudo, auditoria, compilação independente (nas edições Standard e Full), modificação e criação de forks sob os termos da AGPLv3.
+4. A Microsoft NÃO presta suporte técnico ao cliente por este aplicativo e NÃO cobre o processamento interno do Software sob nenhuma política de privacidade da Microsoft.
+
+Ao clicar em aceitar no diálogo inicial de termos, instalar ou utilizar o pacote oficial do COMPRESSION MANAGER, você concorda integralmente com este EULA e reconhece a Política de Privacidade aplicável. Caso discorde, recuse o aceite, não utilize o Software e realize sua remoção limpa pelos controles do Windows.
+
+TERMOS E CONDIÇÕES:
+
+1. DEFINIÇÕES
+   "Licenciador": Fernando Nillsson Cidade, detentor exclusivo dos direitos autorais sobre o código original do Software.
+   "Software": O aplicativo gratuito COMPRESSION MANAGER compilado para Windows x64 em C++23 / Qt 6.12.0. A Edição Standard (ENABLE_RAR_SUPPORT=0 — formatos abertos ZIP, 7Z, TAR e WIM, além de extração multiformato via 7-Zip) é a única edição distribuída oficialmente na Microsoft Store. A Edição Full (ENABLE_RAR_SUPPORT=1 — suporte adicional a RAR para usuários com instalação e licença próprias do WinRAR) destina-se estritamente a compilações locais/pessoais e nunca é distribuída na Microsoft Store.
+   "Licenciado" ou "Você": Pessoa física ou jurídica que obteve o pacote oficial gratuito na Microsoft Store, via instalador oficial do autor ou canal autorizado.
+
+2. CONCESSÃO DE LICENÇA E DESINSTALAÇÃO LIMPA
+   O Licenciador concede licença gratuita (ou comercial conforme contrato específico CLC em anexo apartado, quando contratado por empresas), pessoal, não exclusiva e intransferível para instalar e executar o pacote binário oficial em dispositivos Windows compatíveis como ferramenta utilitária auxiliar para empacotamento, descompactação e verificação de integridade de arquivos e pastas locais.
+   O Usuário possui o direito garantido de desinstalar e remover o Software de maneira limpa a qualquer momento pelas Configurações do Windows ou Menu Iniciar, sem deixar serviços ocultos, drivers ou processos em execução em segundo plano.
+
+3. RESTRIÇÕES SOBRE O PACOTE OFICIAL, EXCEÇÃO LGPL E COMPILAÇÕES DE TERCEIROS
+   Salvo direito imperativo previsto em lei, autorização expressa em contrato comercial escrito ou exercício das liberdades da GNU LGPLv3 / GNU AGPLv3 abaixo especificadas, o Licenciado não poderá:
+   a) Revender comercialmente de forma paga, alugar, arrendar ou sublicenciar o pacote binário oficial distribuído gratuitamente pelo autor;
+   b) Remover ou adulterar avisos de copyright, atribuições de terceiros (NOTICES/LICENSES) ou sinais distintivos identificadores do projeto;
+   c) Modificar ou reempacotar de forma não autorizada o binário oficial assinado pelo autor fazendo-o passar por distribuição oficial, nem utilizar o Software para fins ilícitos (incluindo criação ou disseminação deliberada de bombas de descompactação / zip bombs, exploração de falhas de travessia de caminhos ou manipulação de conteúdo malicioso);
+   d) Engenharia reversa: É proibida a engenharia reversa do binário oficial fechado EXCETO na medida em que tal atividade seja expressamente permitida por lei imperativa ou pelas exceções da GNU LGPLv3 Seção 4 e GNU LGPLv2.1+ para modificação e depuração das bibliotecas dinâmicas cobertas, ressaltando-se que o código-fonte completo da aplicação já é aberto sob GNU AGPLv3 no GitHub.
+   e) Compilações modificadas e forks de terceiros: O Licenciador original não tem controle, não audita e não responde por versões modificadas, recompiladas ou redistribuídas por terceiros a partir do código-fonte público AGPLv3.
+
+4. PROPRIEDADE INTELECTUAL, EXCEÇÃO GNU LGPLv3 SEÇÃO 4 (Qt6) E AGREGAÇÃO 7-ZIP (LGPL v2.1+)
+   O pacote binário oficial é licenciado, não vendido, protegido pela Lei nº 9.609/1998, pela Lei nº 9.610/1998 e por tratados internacionais.
+   - Qt 6.12.0 (Core, Gui, Widgets e plugins dinâmicos — GNU LGPLv3, Seção 4):
+     As bibliotecas Qt6Core.dll, Qt6Gui.dll, Qt6Widgets.dll e respectivos plugins (platforms\, styles\, imageformats\) são vinculadas dinamicamente. Nos termos expressos da Seção 4(d)(1) e 4(e) da GNU LGPLv3, você tem pleno direito garantido de modificar essas bibliotecas Qt, substituí-las por versões compatíveis com a ABI do Qt 6.12.0 e realizar engenharia reversa estritamente na medida necessária para depurar tais modificações no funcionamento com o aplicativo. Nos pacotes distribuídos via instalador tradicional/portátil, a substituição direta das DLLs ocorre na própria pasta do aplicativo. Nos pacotes MSIX da Microsoft Store protegidos por integridade de conteúdo (uap10:PackageIntegrity), para exercer livremente a modificação e revinculação das bibliotecas LGPLv3, o usuário pode extrair/reempacotar os arquivos ou compilar o código-fonte aberto integral disponível no GitHub (AGPL-3.0-only) contra sua própria versão das DLLs Qt 6.12.0.
+   - 7-Zip 26.06 (7zG.exe, 7z.exe, 7z.dll — Agregação Externa sob GNU AGPLv3 Seção 5 e Oferta LGPL v2.1+):
+     O 7-Zip (Copyright (C) 1999-2026 Igor Pavlov) é executado estritamente como programa externo separado por linha de comando via QProcess ("mere aggregation" nos termos da Seção 5 da GNU AGPLv3), NÃO sendo vinculado em memória ao código AGPLv3. Permanecem preservados os avisos integrais da GNU LGPL v2.1+, BSD-2-Clause (Yann Collet — XXH64), BSD-3-Clause (Apple Inc. — LZFSE; Facebook Inc. — ZSTD; Igor Pavlov) e a restrição upstream unRAR de Alexander Roshal em 7z.dll (disponíveis em LICENSES\License.txt e plugins\7Z\License.txt).
+     OFERTA DE CÓDIGO-FONTE CORRESPONDENTE (GNU LGPL v2.1+): O código-fonte correspondente exato da versão redistribuída do 7-Zip (versão 26.06) encontra-se disponível publicamente nos canais oficiais https://www.7-zip.org/download.html e https://sourceforge.net/projects/sevenzip/files/7-Zip/26.06/. Adicionalmente, por meio desta oferta escrita válida pelo prazo de 3 (três) anos a contar da distribuição deste binário, qualquer interessado pode solicitar o código-fonte completo correspondente das bibliotecas LGPL redistribuídas pelo e-mail linceu_lighthouse@outlook.com, mediante fornecimento em mídia física ou meio eletrônico equivalente sem cobrança além do eventual custo físico de envio.
+   - Runtimes de Compilador: MinGW-w64 / GCC 15.1.0 Runtime (GPLv3 com GCC Runtime Library Exception 3.1, em compilações MinGW) e Microsoft Visual C++ CRT app-local (em compilações MSVC).
+   - WinRAR (WinRAR.exe — exclusivamente em builds locais pessoais da Edição Full, ausente da Microsoft Store e da Edição Standard): Software proprietário de win.rar GmbH / Alexander Roshal; nenhum arquivo rarreg.key acompanha este projeto.
+
+5. ESCOPO TÉCNICO, USO AUXILIAR, CONFIRMAÇÕES DE SEGURANÇA E BACKUPS
+   a) Operações de compressão e extração dependem dos binários externos do 7-Zip (e, apenas em builds locais pessoais da Edição Full, do WinRAR), localizados na subpasta plugins\ ou nas pastas padrão do Windows.
+   b) Embora o aplicativo conte com verificação de integridade (comando 't'), confirmações explícitas antes de sobrescrever arquivos existentes e verificação prévia contra travessia de caminhos (Zip Slip / path traversal) na extração, trata-se de software utilitário gratuito sujeito a limitações de ambiente, sistema de arquivos, caminhos longos, permissões e falhas de hardware/terceiros.
+   c) É responsabilidade exclusiva do usuário executar o teste de integridade após compactações importantes, manter cópias de segurança (backups) redundantes e independentes antes de mover, compactar ou sobrescrever documentos relevantes, e inspecionar arquivos de origem desconhecida quanto a vírus, malware ou bombas de descompactação (zip bombs).
+
+6. PRIVACIDADE E SOBERANIA LOCAL DOS DADOS
+   O COMPRESSION MANAGER opera 100% offline, sem telemetria própria e sem conexões de rede. Preferências locais (config.json, language.json, eula_consent.json) e logs de execução (logs\) são gravados exclusivamente em %LOCALAPPDATA%\CompressionManager\ (ou contêiner isolado do pacote MSIX) e regidos pela Política de Privacidade própria em PRIVACY_POLICY\Privacy_Policy_pt_BR.txt (a qual também informa eventuais relatórios agregados da plataforma Microsoft Store, como Error Reporting Data e App Analytics nos termos do ADA Seção 9.b, bem como a responsabilidade do usuário pela abertura local de arquivos protegidos por senha ou contendo dados pessoais de terceiros).
+
+7. ATUALIZAÇÕES E SUPORTE TÉCNICO
+   Atualizações são publicadas voluntariamente via GitHub e Microsoft Store. A Microsoft não fornece suporte ao cliente para este Software. O suporte gratuito do autor (pessoa física) ocorre exclusivamente em regime voluntário de melhores esforços pelo e-mail linceu_lighthouse@outlook.com ou pelo repositório https://github.com/fernandoncidade/Compression_Manager_cpp.
+
+8. VIGÊNCIA E RESCISÃO
+   Esta licença vigora até rescisão pelo usuário (mediante desinstalação limpa) ou rescisão automática em caso de violação de suas cláusulas (permanecendo íntegros os direitos sobre código aberto sob GNU AGPLv3 e bibliotecas LGPL conforme suas próprias seções de vigência).
+
+9. ISENÇÃO DE GARANTIAS ("AS IS") E USO GRATUITO
+   Na extensão máxima permitida em lei (em harmonia com o Código Civil art. 392 para contratos gratuitos/benéficos, as Seções 15 e 16 da GNU AGPLv3, a Lei nº 9.609/1998 e o UCC § 2-316), este aplicativo gratuito é fornecido "NO ESTADO EM QUE SE ENCONTRA" ("AS IS"), "COM TODAS AS SUAS FALHAS", sem garantias explícitas ou implícitas de comercialização, operação ininterrupta ou adequação a um propósito específico, ressalvados os direitos irrenunciáveis da legislação aplicável.
+
+10. LIMITAÇÃO DE RESPONSABILIDADE E CLÁUSULA DE SALVAGUARDA LEGAL
+    Na extensão máxima permitida pela legislação imperativa, o Licenciador original não responderá por lucros cessantes, perda de arquivos não copiados em backup independente, danos decorrentes de arquivos corrompidos ou maliciosos fornecidos por terceiros (zip bombs / malware), uso ilícito ou negligente, compilações modificadas de terceiros baseadas no código AGPLv3, nem por danos indiretos, incidentais ou consequenciais.
+    CLÁUSULA DE SALVAGUARDA: Nenhuma disposição deste EULA exclui ou limita a responsabilidade do Licenciador por dolo (Código Civil, art. 392) nem afasta normas imperativas de ordem pública, direitos irrenunciáveis do consumidor (Código de Defesa do Consumidor — Lei nº 8.078/1990, arts. 14, 25, 46 e 51) ou a responsabilidade objetiva prevista na Diretiva (UE) 2024/2853, art. 15, quando legalmente aplicável.
+
+11. LEGISLAÇÃO APLICÁVEL E FORO
+    Esta Licença é regida pelas leis da República Federativa do Brasil, respeitadas integralmente as normas imperativas de proteção ao consumidor vigentes na jurisdição do usuário. Nas relações de consumo no Brasil, fica assegurado o foro do domicílio do consumidor (CDC art. 101, I; CPC art. 63, § 3º); nas demais hipóteses não consumeristas, aplica-se o foro competente conforme a legislação processual civil aplicável.

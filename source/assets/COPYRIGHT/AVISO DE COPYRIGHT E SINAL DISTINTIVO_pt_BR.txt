@@ -1,0 +1,23 @@
+AVISO DE COPYRIGHT E SINAL DISTINTIVO EM USO — COMPRESSION MANAGER
+Versão 2026.12.1.0, 1 de dezembro de 2026
+====================================================================
+
+Copyright (C) 2025-2026 Fernando Nillsson Cidade. Todos os direitos reservados.
+
+1. TITULARIDADE E ESCOPO DO CÓDIGO-FONTE (GNU AGPLv3 — AGPL-3.0-only):
+O software COMPRESSION MANAGER, incluindo seu código-fonte original em C++23, interface em Qt 6.12.0 Widgets, scripts de build CMake, catálogos de tradução (.ts/.qm) e suíte de testes automatizados, é obra autoral de Fernando Nillsson Cidade, disponibilizada publicamente no GitHub sob a Licença GNU Affero General Public License v3 (GNU AGPLv3, identificador SPDX: AGPL-3.0-only).
+Qualquer pessoa ou organização pode inspecionar, estudar, compilar (nas edições Standard ou Full, via MSVC ou MinGW), modificar e redistribuir obras derivadas do código-fonte público nos exatos termos da GNU AGPLv3. Todas as permissões já concedidas sob a GNU AGPLv3 para versões anteriores publicadas no histórico Git permanecem irrevogáveis nos termos da Seção 2 da GNU AGPLv3.
+
+2. SEPARAÇÃO ENTRE CÓDIGO-FONTE E MATERIAIS RESERVADOS (DIRETRIZ EDITORIAL E IDENTIDADE VISUAL):
+Ressalvados os direitos já conferidos sobre o código-fonte aberto pela GNU AGPLv3 e suas versões históricas:
+- Os manuais operacionais e documentação institucional/narrativa (incluindo docs/, MANUAL.md, History_APP_*.txt e os textos jurídicos e institucionais em source/assets/ABOUT, CLC, COPYRIGHT, EULA, NOTICES, PRIVACY_POLICY e RELEASE), bem como os ativos originais de identidade visual e marca do projeto (Manager-BackUp.ico, docs/images/banner.png e docs/images/logo.png), são de autoria de Fernando Nillsson Cidade com Todos os Direitos Reservados para proteção editorial e prevenção de confusão ao usuário.
+- A denominação "COMPRESSION MANAGER" (bem como "Compression Manager") constitui Sinal Distintivo em Uso pelo autor para identificar suas compilações oficiais e o projeto original, nos termos da Seção 7(e) da GNU AGPLv3 e da legislação aplicável (sem alegação de registro formal perante o INPI caso não depositado).
+- Forks, redistribuições ou compilações modificadas realizadas por terceiros NÃO estão autorizados a se passar pelo pacote oficial do autor na Microsoft Store e devem utilizar sua própria identidade visual, denominação distintiva própria, política de privacidade própria e termos de uso adequados às suas distribuições, mantendo visíveis os avisos de autoria original e as atribuições de terceiros exigidas pela GNU AGPLv3.
+
+3. SEGREGAÇÃO DE EDIÇÕES (STANDARD vs. FULL) E COMPONENTES DE TERCEIROS:
+- Edição Standard (ENABLE_RAR_SUPPORT=0): É a ÚNICA edição distribuída gratuitamente pelo autor na Microsoft Store. Contém zero binários, ícones de marca ou código do WinRAR, utilizando exclusivamente os formatos abertos ZIP, 7Z, TAR e WIM (e extração multiformato) por meio da invocação externa do utilitário 7-Zip via QProcess (agregação independente nos termos da Seção 5 da GNU AGPLv3).
+- Edição Full (ENABLE_RAR_SUPPORT=1): Variante destinada estritamente a compilações locais/pessoais de usuários que possuam instalação e licença legítimas próprias do WinRAR, JAMAIS publicada na Microsoft Store e JAMAIS acompanhada de arquivo de chave pessoal (rarreg.key).
+- Componentes de terceiros permanecem regidos por suas licenças de origem em LICENSES/ e NOTICES/ (Qt 6.12.0 sob GNU LGPLv3; 7-Zip 26.06 sob GNU LGPL v2.1+, BSD-2-Clause, BSD-3-Clause e restrição upstream unRAR sobre 7z.dll; runtimes MSVC CRT e MinGW-w64 GCC Runtime Library Exception).
+
+4. PACOTE BINÁRIO OFICIAL E ISENÇÃO ("AS IS"):
+O pacote binário oficial gratuito assinado digitalmente pelo autor na Microsoft Store e nos canais oficiais é regido pelo EULA Oficial (que substitui o SALT da loja nos termos da Seção 4.i do ADA) e pelo Esclarecimento de Licenciamento Comercial (CLC), sendo vedada sua revenda comercial paga ou apropriação de sinal distintivo por terceiros. O software gratuito é ferramenta utilitária auxiliar fornecida "NO ESTADO EM QUE SE ENCONTRA" ("AS IS"), devendo o usuário manter cópias de segurança independentes e validar pacotes críticos com o teste de integridade ('t').

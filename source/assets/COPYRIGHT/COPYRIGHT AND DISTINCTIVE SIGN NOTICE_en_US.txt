@@ -1,0 +1,23 @@
+COPYRIGHT AND DISTINCTIVE SIGN NOTICE — COMPRESSION MANAGER
+Version 2026.12.1.0, December 1, 2026
+============================================================
+
+Copyright (C) 2025-2026 Fernando Nillsson Cidade. All rights reserved.
+
+1. OWNERSHIP AND OPEN-SOURCE CODEBASE SCOPE (GNU AGPLv3 — AGPL-3.0-only):
+The COMPRESSION MANAGER software, including its original C++23 source code, Qt 6.12.0 Widgets user interface, CMake build scripts, translation catalogs (.ts/.qm), and automated test suite, is authored by Fernando Nillsson Cidade and made publicly available on GitHub under the GNU Affero General Public License v3 (GNU AGPLv3, SPDX identifier: AGPL-3.0-only).
+Anyone is free to inspect, study, compile (Standard or Full edition, via MSVC or MinGW), modify, and redistribute derivative works of the public source code strictly under GNU AGPLv3 terms. All permissions previously granted under GNU AGPLv3 for historical versions published in Git history remain irrevocable pursuant to GNU AGPLv3 Section 2.
+
+2. SEPARATION BETWEEN SOURCE CODE AND RESERVED MATERIALS (EDITORIAL & VISUAL IDENTITY):
+Without prejudice to rights already granted over the open-source codebase under GNU AGPLv3 and its prior Git versions:
+- Operational manuals and institutional/narrative documentation (including docs/, MANUAL.md, History_APP_*.txt, and institutional compliance texts in source/assets/ABOUT, CLC, COPYRIGHT, EULA, NOTICES, PRIVACY_POLICY, and RELEASE), as well as original project visual identity assets (Manager-BackUp.ico, docs/images/banner.png, and docs/images/logo.png), remain Copyright Fernando Nillsson Cidade, All Rights Reserved, to preserve editorial integrity and prevent end-user confusion.
+- The name "COMPRESSION MANAGER" (as well as "Compression Manager") is a Distinctive Sign in Use by the author to identify his official builds and original project pursuant to GNU AGPLv3 Section 7(e) and applicable law (without claiming formal trademark registration where none is filed).
+- Third-party forks, redistributions, or modified builds are NOT authorized to impersonate the author's official Microsoft Store package and must supply their own visual branding, distinctive name, privacy policy, and end-user terms while preserving original authorship notices and third-party attributions required by GNU AGPLv3.
+
+3. EDITION SEGREGATION (STANDARD vs. FULL) & THIRD-PARTY COMPONENTS:
+- Standard Edition (ENABLE_RAR_SUPPORT=0): The SOLE edition officially distributed free of charge by the author on the Microsoft Store. It contains zero WinRAR binaries, trademarked logos, or RAR code paths, operating exclusively on open formats (ZIP, 7Z, TAR, and WIM) plus multiformat extraction by invoking 7-Zip as a separate external process via QProcess (mere aggregation under GNU AGPLv3 Section 5).
+- Full Edition (ENABLE_RAR_SUPPORT=1): Variant strictly intended for local/personal builds by users holding their own legitimate WinRAR installation/license, NEVER published on the Microsoft Store and NEVER bundling any personal registration key file (rarreg.key).
+- Third-party components remain governed by their upstream licenses in LICENSES/ and NOTICES/ (Qt 6.12.0 under GNU LGPLv3; 7-Zip 26.06 under GNU LGPL v2.1+, BSD-2-Clause, BSD-3-Clause, and upstream unRAR restriction on 7z.dll; MSVC CRT and MinGW-w64 GCC Runtime Library Exception).
+
+4. AUTHOR'S OFFICIAL BINARY PACKAGE AND DISCLAIMER ("AS IS"):
+The author's free, digitally signed official binary package on the Microsoft Store and official release channels is governed by the Official EULA (which supersedes the Store's SALT under ADA Section 4.i) and the Commercial Licensing Clarification (CLC). Paid commercial resale or misappropriation of the author's distinctive sign is prohibited. Provided as a free auxiliary utility "AS IS"; users must maintain independent backups and validate critical archives with integrity testing ('t').

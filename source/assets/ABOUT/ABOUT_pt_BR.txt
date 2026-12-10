@@ -1,0 +1,57 @@
+COMPRESSION MANAGER
+Versão: 2026.12.1.0
+Autores: Fernando Nillsson Cidade
+E-mail: linceu_lighthouse@outlook.com
+Repositório Oficial: https://github.com/fernandoncidade/Compression_Manager_cpp
+
+Resumo:
+COMPRESSION MANAGER é um utilitário gráfico nativo de alto desempenho para Windows (desenvolvido em C++23 e Qt 6.12.0 Widgets) projetado para empacotamento, extração segura, atualização e verificação de integridade de arquivos e pastas. Oferece suporte a múltiplos formatos (ZIP, 7Z, TAR, WIM na Edição Standard oficial da Microsoft Store; adicionando RAR apenas em compilações locais pessoais da Edição Full; e extração multiformato), múltiplos diretórios de saída por formato, níveis de compressão configuráveis, confirmação antes de sobrescrever arquivos existentes, proteção contra travessia de diretórios (Zip Slip), processamento assíncrono em segundo plano, Layout Padrão e Layout Duplo adaptativo, interface bilíngue em tempo de execução (pt_BR / en_US) e distribuição autônoma para Windows 10/11 x64 sem necessidade de instalar interpretadores ou runtimes externos.
+
+Duas Edições Independentes de Produto:
+- Edição Standard (ENABLE_RAR_SUPPORT=0 — Única Edição Oficial da Microsoft Store): focada exclusivamente em formatos abertos (ZIP, 7Z, TAR e WIM) com motor 7-Zip puro invocado via processo externo e segregação total contra dependências ou binários WinRAR/RAR.
+- Edição Full (ENABLE_RAR_SUPPORT=1 — Compilação Local/Pessoal Apenas): suporta empacotamento em RAR, ZIP, 7Z, TAR e WIM (7-Zip e WinRAR) e extração ampla incluindo .rar, destinada estritamente a uso pessoal de usuários que possuam instalação e licença legítimas do WinRAR (jamais publicada na Microsoft Store e sem inclusão de rarreg.key).
+
+Funcionalidades Principais:
+- Compressão de pastas e arquivos em .zip (0, 1, 3, 5, 7, 9), .7z (0, 1, 3, 5, 7, 9), .tar (0 - Armazenar), .wim (0 - Armazenar) e, na Edição Full local, .rar (níveis 0–5).
+- Extração rápida preservando integralmente a árvore original de diretórios (.zip, .7z, .tar, .wim, .bz2, .tar.xz, .tgz, .tar.gz, .zipx, .lzh, .iso, .rar etc.), com validação prévia contra travessia de diretórios (Zip Slip / path traversal) e alerta de confirmação para pastas de destino já preenchidas.
+- Seleção e persistência de múltiplos diretórios de saída independentes por formato e para extração, com confirmação explícita antes de substituir arquivos compactados já existentes.
+- Arrastar e soltar (Drag & Drop) direto do Windows Explorer para listas de entrada e pastas de saída, com suporte inclusive a sessões elevadas via ponte UIPI WM_DROPFILES.
+- Opção 'Atualizar arquivos existentes' para sincronizar ou adicionar novos itens sem recriar pacotes do zero.
+- Verificação de integridade bloco a bloco (comando 't' do 7-Zip) sem precisar gravar arquivos extraídos em disco.
+- Dois modos de interface: Layout Padrão (Layout 1) e Layout Duplo paralelo (Layout 2) com orientação automática horizontal/vertical responsiva e preservação do estado maximizado.
+- Troca dinâmica de idioma entre Português (Brasil) e English (US) em tempo de execução, sem reiniciar o programa.
+- Aceite inicial de termos (EULA e Política de Privacidade) na primeira execução e operação 100% offline Local-First em %LOCALAPPDATA%\CompressionManager\.
+
+Arquitetura Nativa e Implantação (C++23 / Qt 6.12.0):
+- Base GUI: C++23 nativo com Qt 6.12.0 (Qt6Core.dll, Qt6Gui.dll, Qt6Widgets.dll e plugins nativos qwindows.dll / qmodernwindowsstyle.dll / qico.dll), sem dependência de Python ou PyInstaller.
+- Compiladores e Implantação App-Local: suporte dual para MSVC x64 (14.52.37025 / Windows SDK 10.0.28000.0 com DLLs CRT app-local, sem empacotar vc_redist.x64.exe) e MinGW-w64 x64 (GCC 15.1.0).
+- Motores de Compressão/Extração: invocação assíncrona em threads dedicadas via QProcess com lista explícita de argumentos para 7-Zip 26.06 (7zG.exe / 7z.exe, agregado externamente sob AGPLv3 Seção 5) e, apenas em builds locais pessoais da Edição Full, WinRAR (WinRAR.exe).
+- Persistência Local: preferências de métodos, idiomas e aceite inicial gravados em JSON (%LOCALAPPDATA%\CompressionManager\config.json, language.json e eula_consent.json) e logs locais em %LOCALAPPDATA%\CompressionManager\logs\.
+
+Privacidade, Soberania de Dados e Desinstalação Limpa:
+- A Microsoft NÃO fornece política de privacidade nem suporte ao cliente para o COMPRESSION MANAGER; aplica-se a Política de Privacidade própria do Software (PRIVACY_POLICY), com transparência quanto a relatórios agregados da plataforma Microsoft Store (ADA Seção 9.b).
+- Nenhum dado, nome de arquivo ou configuração é enviado a servidores externos pelo aplicativo.
+- Desinstalação limpa garantida pelas Configurações do Windows ou Menu Iniciar sem deixar serviços em segundo plano.
+
+Como Usar (Resumo Rápido):
+1. Na primeira execução, leia e aceite o EULA Oficial e a Política de Privacidade.
+2. Adicione pastas e arquivos clicando em 'Adicionar Pastas' / 'Adicionar Arquivos' ou arrastando diretamente do Windows Explorer.
+3. Em 'Configurações > Selecionar Método de Compressão', ajuste o nível desejado por formato.
+4. Defina os diretórios de saída desejados clicando em 'Especificar Saída' (ou arrastando pastas para os quadros de destino).
+5. Selecione os formatos visíveis no painel de métodos ou ative 'Configurações > Layouts > Segundo Layout' para operar múltiplos fluxos lado a lado.
+6. Utilize os botões de armazenamento correspondentes (ex.: 'Armazenar ZIP', 'Armazenar 7Z') ou execute 'Testar Integridade' / 'Extrair Arquivos', confirmando quando houver risco de sobrescrita.
+
+Modelo de Licenciamento e Termos Legais ("AS IS"):
+- Código-fonte aberto disponibilizado no GitHub sob a Licença GNU Affero General Public License v3 (GNU AGPLv3 — SPDX: AGPL-3.0-only, arquivo LICENSE). Documentação institucional e identidade visual com direitos reservados (Todos os Direitos Reservados).
+- Pacote binário pré-compilado e assinado distribuído oficialmente gratuitamente na Microsoft Store (Edição Standard) e instaladores oficiais do autor regido pelo EULA Oficial (que substitui o SALT nos termos do ADA Seção 4.i) e pelo Esclarecimento Comercial (CLC).
+- Componentes de terceiros integrados:
+  - Qt Framework 6.12.0 — Copyright (C) The Qt Company Ltd. (GNU LGPLv3 com exceção expressa da Seção 4 para modificação, substituição e depuração de DLLs).
+  - 7-Zip 26.06 — Copyright (C) 1999-2026 Igor Pavlov (GNU LGPL v2.1+ com oferta escrita de código-fonte correspondente, BSD 2-clause, BSD 3-clause e restrição upstream unRAR), incluindo contribuições de Apple Inc. (LZFSE, BSD 3-clause), Facebook Inc. (ZSTD, BSD 3-clause), Yann Collet (XXH64, BSD 2-clause) e Alexander Roshal (restrição unRAR).
+  - WinRAR (exclusivamente em builds pessoais da Edição Full) — Copyright (C) Alexander Roshal / win.rar GmbH (proprietário; nenhum arquivo rarreg.key é redistribuído com o projeto).
+  - MinGW-w64 / GCC Runtime Library (em builds MinGW) e Microsoft Visual C++ Runtime / Windows SDK.
+- Escopo Auxiliar Gratuito e Salvaguarda ("AS IS"): Este software gratuito é fornecido no estado em que se encontra ("AS IS"), sem garantias expressas ou implícitas, nos termos do EULA Oficial, Código Civil art. 392, Diretiva (UE) 2024/2853 art. 15 e Seções 15 e 16 da GNU AGPLv3. Mantenha sempre cópias de segurança independentes de seus arquivos críticos e execute o teste de integridade após compactações importantes.
+
+Contato e Suporte:
+- Autor: Fernando Nillsson Cidade (Desenvolvedor Individual)
+- E-mail (voluntário / melhores esforços, sem SLA): linceu_lighthouse@outlook.com
+- Repositório Oficial: https://github.com/fernandoncidade/Compression_Manager_cpp

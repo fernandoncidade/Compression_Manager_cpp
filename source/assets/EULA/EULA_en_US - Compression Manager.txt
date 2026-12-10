@@ -1,0 +1,65 @@
+END USER LICENSE AGREEMENT (EULA) — COMPRESSION MANAGER
+Version 2026.12.1.0, December 1, 2026
+
+Copyright (c) 2025-2026 Fernando Nillsson Cidade. All rights reserved.
+
+DUAL-LICENSING, SALT SUPERSESSION, AND MICROSOFT INDEPENDENCE NOTICE:
+1. This End User License Agreement (EULA) governs EXCLUSIVELY the precompiled, packaged, and digitally signed binary distributions officially published by the author on the Microsoft Store (Standard Edition) and official COMPRESSION MANAGER channels.
+2. EXPRESS SUPERSESSION OF THE SALT (ADA Section 4.i): For Microsoft Store acquisitions, pursuant to Section 4.i of the Microsoft Store App Developer Agreement (ADA), this EULA EXPRESSLY REPLACES AND SUPERSEDES the Microsoft Store Standard Application License Terms (SALT), ensuring full legal compatibility with GNU LGPLv3 (Qt 6.12.0) and GNU LGPLv2.1+ (7-Zip). Mandatory non-waivable statutory consumer rights under applicable law remain preserved in all cases.
+3. The complete C++23 and Qt 6.12.0 source code of this project is publicly licensed on GitHub under the GNU Affero General Public License v3 (GNU AGPLv3, SPDX: AGPL-3.0-only), granting full rights to inspect, audit, compile independently (for either Standard or Full editions), modify, and fork under AGPLv3 terms.
+4. Microsoft does NOT provide customer or technical support for this application and does NOT cover internal Software processing under any Microsoft privacy policy.
+
+By clicking accept in the initial terms dialog, installing, or using the official COMPRESSION MANAGER binary package, you agree to this EULA in full and acknowledge the Privacy Policy. If you do not agree, decline acceptance, do not use the Software, and remove it cleanly via Windows controls.
+
+TERMS AND CONDITIONS:
+
+1. DEFINITIONS
+   "Licensor": Fernando Nillsson Cidade, exclusive copyright holder of the original Software codebase.
+   "Software": The free COMPRESSION MANAGER application compiled for Windows x64 in C++23 / Qt 6.12.0. The Standard Edition (ENABLE_RAR_SUPPORT=0 — open formats ZIP, 7Z, TAR, and WIM, plus multiformat extraction via 7-Zip) is the sole edition officially distributed on the Microsoft Store. The Full Edition (ENABLE_RAR_SUPPORT=1 — adding RAR support for users with their own legitimate WinRAR installation/license) is strictly for local/personal builds and is never distributed on the Microsoft Store.
+   "Licensee" or "You": Any individual or legal entity that obtained the official free package from the Microsoft Store, an official author installer, or an authorized channel.
+
+2. LICENSE GRANT AND CLEAN UNINSTALLATION
+   Licensor grants a free (or commercial when explicitly governed by a separate signed Commercial License Agreement / CLC addendum), personal, non-exclusive, and non-transferable license to install and run the official binary package on compatible Windows systems as an auxiliary desktop utility for archiving, extracting, and integrity-testing local files and folders.
+   The User has the guaranteed right to cleanly uninstall and remove the Software at any time through Windows Settings or the Start Menu without leaving hidden background services, drivers, or persistent processes running.
+
+3. RESTRICTIONS ON THE OFFICIAL BINARY PACKAGE, LGPL EXCEPTION, AND THIRD-PARTY BUILDS
+   Unless expressly required by mandatory law, authorized by written commercial contract, or permitted by the GNU LGPLv3 / GNU AGPLv3 freedoms specified below, Licensee may not:
+   a) Commercially resell for a fee, rent, lease, or sublicense the author's official free binary distribution;
+   b) Remove, obscure, or alter copyright notices, third-party attributions (NOTICES/LICENSES), or project distinctive signs;
+   c) Tamper with or perform unauthorized repackaging of the author's digitally signed official binary claiming official status, nor use the Software for unlawful or malicious purposes (including deliberately crafting or distributing decompression bombs / zip bombs, exploiting path traversal flaws, or handling malicious payloads);
+   d) Reverse Engineering: Reverse engineering of the official binary is prohibited EXCEPT to the extent expressly permitted by mandatory law or under GNU LGPLv3 Section 4 and GNU LGPLv2.1+ exclusively to modify and debug covered dynamic libraries (noting that the entire application source code is openly published under GNU AGPLv3 on GitHub);
+   e) Third-Party Forks and Modified Builds: The original Licensor does not audit, control, or assume any liability for modified, recompiled, or redistributed builds created by third parties from the public AGPLv3 source code.
+
+4. INTELLECTUAL PROPERTY, GNU LGPLv3 SECTION 4 EXCEPTION (Qt6), AND 7-ZIP AGGREGATION (LGPL v2.1+)
+   The official binary package is licensed, not sold, and is protected under Brazilian Law No. 9.609/1998, Law No. 9.610/1998, and international copyright treaties.
+   - Qt 6.12.0 (Core, Gui, Widgets, and dynamic plugins — GNU LGPLv3 Section 4):
+     Qt6Core.dll, Qt6Gui.dll, Qt6Widgets.dll, and plugins (platforms\, styles\, imageformats\) are dynamically linked. Pursuant explicitly to GNU LGPLv3 Sections 4(d)(1) and 4(e), you are fully permitted to modify those Qt libraries, replace them with ABI-compatible Qt 6.12.0 builds, and reverse-engineer solely to the extent necessary for debugging such modifications in combination with the application. In standalone/installer deployments, DLLs may be replaced directly in the application folder. In Microsoft Store MSIX packages protected by Windows content integrity enforcement (uap10:PackageIntegrity), users wishing to exercise LGPLv3 modification/relinking rights may unpack/repackage the binaries or build directly from the complete public C++23 source repository on GitHub (AGPL-3.0-only) against their modified Qt 6.12.0 libraries.
+   - 7-Zip 26.06 (7zG.exe, 7z.exe, 7z.dll — External Aggregation under GNU AGPLv3 Section 5 & LGPL v2.1+ Offer):
+     7-Zip (Copyright (C) 1999-2026 Igor Pavlov) is invoked strictly as a separate external executable via QProcess ("mere aggregation" under GNU AGPLv3 Section 5), NOT linked in memory with AGPLv3 code. All upstream notices under GNU LGPL v2.1+, BSD-2-Clause (Yann Collet — XXH64), BSD-3-Clause (Apple Inc. — LZFSE; Facebook Inc. — ZSTD; Igor Pavlov), and Alexander Roshal's upstream unRAR decompression restriction in 7z.dll remain preserved in LICENSES\License.txt and plugins\7Z\License.txt.
+     WRITTEN CORRESPONDING SOURCE OFFER (GNU LGPL v2.1+): The exact corresponding source code for the redistributed 7-Zip version (26.06) is publicly available at https://www.7-zip.org/download.html and https://sourceforge.net/projects/sevenzip/files/7-Zip/26.06/. Additionally, under this written offer valid for three (3) years from the date of binary distribution, anyone may request the complete corresponding source code of the redistributed LGPL libraries by writing to linceu_lighthouse@outlook.com, to be supplied via physical medium or equivalent electronic transfer for no charge exceeding physical distribution cost.
+   - Compiler Runtimes: MinGW-w64 / GCC 15.1.0 Runtime (GPLv3 with GCC Runtime Library Exception 3.1 in MinGW builds) and app-local Microsoft Visual C++ CRT (MSVC builds).
+   - WinRAR (WinRAR.exe — strictly in personal local Full Edition builds, excluded from Microsoft Store and Standard Edition): Proprietary software by win.rar GmbH / Alexander Roshal; no rarreg.key file is ever bundled in this project.
+
+5. TECHNICAL SCOPE, AUXILIARY USE, SAFETY CONFIRMATIONS, AND BACKUPS
+   a) Archiving and extraction depend on local external 7-Zip binaries (and WinRAR solely in personal local Full Edition builds), resolved from plugins\ or standard Windows paths.
+   b) Although the application includes integrity testing (command 't'), explicit overwrite confirmation prompts prior to replacing existing archives or extracting into non-empty folders, and pre-extraction path-traversal checks (Zip Slip protection), it remains a free auxiliary desktop tool subject to OS, filesystem, long-path, permission, and hardware/third-party limits.
+   c) Users retain sole responsibility for executing integrity tests after critical archive operations, maintaining independent redundant backups before moving, archiving, or overwriting important files, and inspecting untrusted external archives for malware or decompression bombs (zip bombs).
+
+6. PRIVACY AND LOCAL-FIRST DATA SOVEREIGNTY
+   COMPRESSION MANAGER operates 100% offline with zero application telemetry and zero network calls. Local preferences (config.json, language.json, eula_consent.json) and execution logs (logs\) are stored solely under %LOCALAPPDATA%\CompressionManager\ (or the isolated MSIX container) and are governed by Privacy_Policy_en_US.txt (which also discloses Microsoft Store platform Error Reporting Data / App Analytics under ADA Section 9.b and user responsibility for opening encrypted/password-protected archives or files containing third-party personal data).
+
+7. UPDATES AND TECHNICAL SUPPORT
+   Updates may be published voluntarily via GitHub and the Microsoft Store. Microsoft provides NO customer support for this Software. Free support from the author (individual developer) takes place strictly on a voluntary best-effort basis via email (linceu_lighthouse@outlook.com) or through https://github.com/fernandoncidade/Compression_Manager_cpp.
+
+8. TERM AND TERMINATION
+   This EULA remains effective until terminated by clean uninstallation or automatically upon material breach of its terms (without terminating valid open-source rights under GNU AGPLv3 or LGPL libraries pursuant to their own terms).
+
+9. DISCLAIMER OF WARRANTIES ("AS IS") AND FREE USE
+   To the maximum extent permitted by applicable law (in harmony with Brazilian Civil Code Art. 392 for gratuitous contracts, GNU AGPLv3 Sections 15–16, Brazilian Law No. 9.609/1998, and UCC § 2-316), this free application is provided "AS IS", "WITH ALL FAULTS", and "AS AVAILABLE", without express or implied warranties of merchantability, uninterrupted operation, or fitness for a particular purpose, preserving any non-waivable statutory rights.
+
+10. LIMITATION OF LIABILITY AND LEGAL SAFEGUARD CLAUSE
+    To the maximum extent permitted by mandatory law, the original Licensor shall not be liable for lost profits, data loss where independent backups were not maintained, damages arising from corrupted or malicious third-party archives (zip bombs / malware), unlawful or negligent use, modified third-party forks built from the AGPLv3 codebase, or any indirect, incidental, special, punitive, or consequential damages.
+    LEGAL SAFEGUARD: Nothing in this EULA excludes or limits Licensor's liability for willful misconduct ("dolo", Brazilian Civil Code Art. 392), overrides mandatory public-order rules, waives non-waivable consumer protection rights (Brazilian Consumer Defense Code — Law No. 8.078/1990, Arts. 14, 25, 46, and 51), or excludes strict defective-product liability under EU Directive 2024/2853 Art. 15 where legally applicable.
+
+11. GOVERNING LAW AND VENUE
+    This Agreement is governed by the laws of the Federative Republic of Brazil, strictly respecting mandatory consumer protection laws in Licensee's jurisdiction. For Brazilian consumer disputes, venue is guaranteed at the consumer's domicile (CDC Art. 101, I; CPC Art. 63, § 3); for non-consumer disputes, venue lies with the competent court under applicable civil procedural law.

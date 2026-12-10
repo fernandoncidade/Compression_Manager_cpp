@@ -1,0 +1,44 @@
+COMMERCIAL LICENSING CLARIFICATION AND SUPPORT POLICY — COMPRESSION MANAGER
+Version: 2026.12.1.0
+Date: December 1, 2026
+
+Author and Developer: Fernando Nillsson Cidade (Individual Developer)
+Support & Contact Email: linceu_lighthouse@outlook.com
+Official Website / Repository: https://github.com/fernandoncidade/Compression_Manager_cpp
+MSIX Identity: Configured in the official Microsoft Store manifest (technical identifiers omitted for security)
+
+--------------------------------------------------------------------------------
+
+1. ASYMMETRIC/HYBRID MODEL, OPEN SOURCE CODEBASE & EDITORIAL SEPARATION:
+The COMPRESSION MANAGER project adopts a transparent Asymmetric/Hybrid Model anchored in exclusive authorship of the original C++23 / Qt 6.12.0 codebase:
+- Track A — Open Source Codebase (GitHub): All original C++23 and Qt 6.12.0 source code (including CMake scripts, translation catalogs, and automated test suite) is publicly available on GitHub under the GNU Affero General Public License v3 (GNU AGPLv3, SPDX: AGPL-3.0-only). Anyone may inspect, audit, compile (Standard or Full editions via MSVC or MinGW), modify, and redistribute derivative works provided they honor GNU AGPLv3 copyleft obligations.
+- Track B — Official Free Binary (Microsoft Store — Standard Edition): The free binary distributed officially by the author on the Microsoft Store and official installers is governed by the Official EULA (which expressly supersedes the Store's SALT pursuant to ADA Section 4.i) and this Commercial Licensing Clarification (CLC — denoting optional bespoke B2B commercial licensing).
+- Editorial & Visual Identity Separation: Pursuant to the Copyright and Distinctive Sign Notice, operational manuals (docs/, MANUAL.md), institutional texts in source/assets/, and original project visual identity assets (Manager-BackUp.ico, docs/images/*, and distinctive sign "COMPRESSION MANAGER") remain Copyright Fernando Nillsson Cidade, All Rights Reserved, to prevent user confusion with the author's official Store package (without affecting irrevocable GNU AGPLv3 grants over prior Git history under Section 2). Third-party forks must provide their own visual identity, privacy policy, and terms.
+
+2. OFFICIAL MICROSOFT STORE EDITION (STANDARD), PERSONAL FULL EDITION & CLEAN UNINSTALL:
+- Standard Edition (ENABLE_RAR_SUPPORT=0): The SOLE edition officially published and distributed free of charge by the author on the Microsoft Store. It supports open formats (ZIP, 7Z, TAR, and WIM) plus multiformat extraction via external 7-Zip subprocesses, with zero WinRAR binaries or code.
+- Full Edition (ENABLE_RAR_SUPPORT=1): Intended strictly for local/personal builds by users holding their own legitimate WinRAR installation/license, NEVER published on the Microsoft Store and NEVER bundling any personal registration key file (rarreg.key).
+- Clean Uninstallation: Users may cleanly uninstall and remove the package at any time through Windows Settings or the Start Menu without leaving hidden background processes, drivers, or persistent services behind.
+- Paid commercial resale, misleading repackaging, or misappropriation of the author's distinctive sign on the official digitally signed binary package is strictly prohibited.
+
+3. TECHNICAL SUPPORT POLICY AND MICROSOFT NON-COVERAGE:
+Development and maintenance of this project are conducted by the author as a personal independent software initiative. Therefore:
+a) Microsoft does NOT provide customer or technical support for COMPRESSION MANAGER, and the Microsoft Privacy Statement does not cover internal Software processing (COMPRESSION MANAGER's own Privacy Policy in PRIVACY_POLICY applies);
+b) Technical support provided by the author (individual developer) takes place via email (linceu_lighthouse@outlook.com) and publicly via the Issues and Discussions tabs of the official GitHub repository;
+c) Free community support is provided strictly on a voluntary best-effort basis according to author availability, without guaranteed turnaround times, telephone support, or commercial SLA.
+
+4. TECHNICAL SCOPE, SAFETY CONTROLS & LEGAL SAFEGUARD ("AS IS"):
+COMPRESSION MANAGER is distributed free of charge as an auxiliary desktop utility for local file packaging, extraction, and checksum integrity testing (Store Standard Edition: ZIP, 7Z, TAR, WIM; personal local Full Edition: adds RAR). Users must maintain independent backups of critical data, validate important archives using integrity testing ('t'), review overwrite confirmations, and inspect untrusted third-party archives for malicious payloads. To the maximum extent permitted by law (Brazilian Civil Code Art. 392, Law No. 9.609/1998, Official EULA, and GNU AGPLv3 Sections 15–16), the free Software is supplied "AS IS" without warranties, preserving liability for willful misconduct ("dolo"), mandatory public-order rules, non-waivable consumer rights (CDC Arts. 14, 25, 46, and 101, I), and EU Directive 2024/2853 Art. 15 where applicable.
+
+5. THIRD-PARTY COMPONENTS, EXTERNAL AGGREGATION & COMPLIANCE:
+- Standard Edition (zero WinRAR binaries; sole official Store release): Relies on dynamic Qt 6.12.0 (GNU LGPLv3 with express Section 4 rights preserved in the EULA), C++23 Runtime (app-local MSVC CRT or MinGW-w64 GCC Runtime Library Exception 3.1), and the external 7-Zip 26.06 utility invoked strictly as a separate process via QProcess (mere aggregation under GNU AGPLv3 Section 5). Although free of WinRAR binaries, upstream 7z.dll incorporates code under GNU LGPL v2.1+, BSD-2-Clause, BSD-3-Clause, and Alexander Roshal's upstream unRAR restriction (prohibiting reverse-engineering to recreate the proprietary RAR compression algorithm); accordingly, 7-Zip remains strictly isolated as an external executable with an explicit LGPL v2.1+ corresponding source offer.
+- Full Edition (local/personal build use only): Additionally orchestrates external WinRAR.exe (win.rar GmbH / Alexander Roshal), governed by the vendor's proprietary license held by the user (no rarreg.key file is ever bundled).
+- Full third-party license texts and notices accompany distributions under LICENSES/ and NOTICES/.
+
+6. CUSTOM COMMERCIAL LICENSING (BESPOKE B2B AGPLv3 EXCEPTIONS):
+For enterprises, academic institutions, or system integrators requiring:
+- An exemption from GNU AGPLv3 copyleft obligations for closed-source distribution or custom corporate integration of the author's original COMPRESSION MANAGER source code (excluding third-party tools governed by their own licenses, such as Qt LGPLv3, 7-Zip, and external utilities);
+- Formal commercial maintenance contracts, dedicated SLAs, bespoke UI customization, or tailored enterprise compliance addenda (governed under separate written agreement and the laws of the Federative Republic of Brazil);
+
+Please contact the author directly by email at:
+linceu_lighthouse@outlook.com

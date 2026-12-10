@@ -1,0 +1,52 @@
+AVISOS E ATRIBUIÇÕES DE TERCEIROS — COMPRESSION MANAGER
+Versão 2026.12.1.0, 1 de dezembro de 2026
+
+Este documento relaciona o licenciamento principal do COMPRESSION MANAGER e todas as bibliotecas, compiladores e motores externos integrados ou invocados pelo aplicativo em C++23 e Qt 6.12.0, com o objetivo de cumprir integralmente as obrigações da GNU AGPLv3, GNU LGPLv3 (incluindo a exceção da Seção 4 para substituição e depuração de bibliotecas dinâmicas), GNU LGPLv2.1+ (incluindo oferta escrita de código-fonte correspondente), licenças BSD e termos dos respectivos autores.
+
+1. COMPRESSION MANAGER (MODELO ASSIMÉTRICO / HÍBRIDO)
+   Copyright (C) 2025-2026 Fernando Nillsson Cidade. Todos os direitos reservados.
+   Repositório Oficial: https://github.com/fernandoncidade/Compression_Manager_cpp
+   - Código-Fonte Aberto (GitHub): Licenciado sob a GNU Affero General Public License versão 3 (GNU AGPLv3, SPDX: AGPL-3.0-only — ver LICENSE e LICENSES\GNU AFFERO GENERAL PUBLIC LICENSE Version 3.txt).
+   - Pacote Oficial / Microsoft Store (Edição Standard) / Instaladores Oficiais: Distribuído gratuitamente sob o EULA Oficial (EULA\EULA_pt_BR - Compression Manager.txt — substituindo o SALT nos termos do ADA Seção 4.i) e CLC (CLC\CLC_pt_BR - Compression Manager.txt).
+   - Aviso "AS IS" e Salvaguarda: Aplicativo gratuito auxiliar fornecido "NO ESTADO EM QUE SE ENCONTRA" ("AS IS"), mantendo o usuário exclusiva responsabilidade por backups independentes e teste de integridade ('t'), sem exclusão de dolo (CC art. 392) nem de normas imperativas de consumo ou Diretiva (UE) 2024/2853 art. 15 quando aplicável.
+
+2. QT APPLICATION FRAMEWORK (C++ / WIDGETS — CONFORMIDADE GNU LGPLv3 SEÇÃO 4)
+   Versão: 6.12.0
+   Copyright (C) The Qt Company Ltd. e demais contribuidores.
+   Licença: GNU Lesser General Public License versão 3 (GNU LGPLv3 — ver LICENSES\GNU LESSER GENERAL PUBLIC LICENSE Version 3.txt e GPL Version 3.txt).
+   Código-fonte e informações oficiais: https://www.qt.io/licensing e https://code.qt.io/
+   Substituição, Modificação e Depuração de DLLs sob LGPLv3 Seção 4:
+   - As bibliotecas do Qt utilizadas pelo aplicativo (Qt6Core.dll, Qt6Gui.dll, Qt6Widgets.dll e plugins em plugins\platforms\, plugins\styles\ e plugins\imageformats\) são implantadas como bibliotecas dinâmicas compartilhadas (DLLs).
+   - Conforme a Seção 4(d)(1) e 4(e) da GNU LGPLv3 e expressamente preservado no EULA Oficial, o usuário tem o direito de modificar, substituir essas bibliotecas dinâmicas por versões compatíveis com a ABI do Qt 6.12.0 e depurar tais modificações. Em pacotes MSIX protegidos por uap10:PackageIntegrity, a recompilação ou reempacotamento pode ser realizada diretamente a partir do repositório aberto AGPL-3.0-only no GitHub.
+
+3. 7-ZIP 26.06 (MOTOR EXTERNO AGREGADO VIA QPROCESS — CONFORMIDADE AGPLv3 SEÇÃO 5 & LGPL v2.1+)
+   Copyright (C) 1999-2026 Igor Pavlov.
+   Executáveis e biblioteca externos invocados exclusivamente via processo separado QProcess (mere aggregation nos termos da Seção 5 da GNU AGPLv3, sem vinculação em memória): 7zG.exe, 7z.exe e 7z.dll (pasta plugins\7Z\ ou instalação do sistema).
+   Licenciamento oficial do 7-Zip (ver LICENSES\License.txt e plugins\7Z\License.txt):
+   - 7z.dll: GNU LGPL v2.1+ como licença principal para a maior parte do código, com módulos específicos sob BSD 3-Clause, BSD 2-Clause e restrição upstream unRAR.
+   - Demais arquivos do 7-Zip: GNU LGPL v2.1+.
+   Oferta de Código-Fonte Correspondente (GNU LGPL v2.1+ — Versão 26.06):
+   - Código-fonte oficial correspondente: https://www.7-zip.org/download.html e https://sourceforge.net/projects/sevenzip/files/7-Zip/26.06/
+   - Oferta escrita (válida por 3 anos a partir da distribuição binária): mediante solicitação para linceu_lighthouse@outlook.com, o código-fonte completo correspondente das bibliotecas LGPL redistribuídas será fornecido em mídia física ou via transferência eletrônica sem custo superior ao eventual envio físico.
+   Créditos adicionais incorporados no 7-Zip:
+   - Igor Pavlov — autor principal do 7-Zip (GNU LGPL v2.1+, BSD-2-Clause, BSD-3-Clause).
+   - Apple Inc. — algoritmo de descompressão LZFSE (BSD 3-Clause).
+   - Facebook Inc. — algoritmo de descompressão ZSTD (BSD 3-Clause).
+   - Yann Collet — algoritmo XXH64 (BSD 2-Clause).
+   - Alexander Roshal — código de descompressão unRAR (sujeito à restrição upstream de não recriação do algoritmo proprietário de compressão RAR).
+
+4. WINRAR (MOTOR EXTERNO — EXCLUSIVO DE COMPILAÇÕES LOCAIS PESSOAIS DA EDIÇÃO FULL)
+   Copyright (C) Alexander Roshal / win.rar GmbH.
+   Escopo rigoroso de edição:
+   - Na Edição Standard (ENABLE_RAR_SUPPORT=0 — única edição publicada na Microsoft Store), NÃO há qualquer integração, referência binária ou arquivo do WinRAR.
+   - Na Edição Full (ENABLE_RAR_SUPPORT=1 — exclusiva para compilações locais/pessoais de usuários com licença própria do WinRAR e nunca publicada na Microsoft Store), o aplicativo invoca localmente o binário WinRAR.exe exclusivamente quando o usuário solicita operações RAR.
+   - Nenhuma chave de registro ou licença pessoal (rarreg.key) acompanha o repositório, as distribuições ou os instaladores do COMPRESSION MANAGER.
+
+5. RUNTIME DE COMPILADOR E PLATAFORMA WINDOWS (MSVC / MINGW-W64 / WINDOWS SDK)
+   - Distribuições MSVC: compiladas com Microsoft Visual C++ 14.52.37025 e Windows SDK 10.0.28000.0, distribuindo localmente (app-local) apenas as DLLs redistribuíveis essenciais (Microsoft.VC145.CRT: msvcp140.dll, msvcp140_1.dll, msvcp140_2.dll, vcruntime140.dll, vcruntime140_1.dll), sem embutir o pacote completo vc_redist.x64.exe.
+   - Distribuições MinGW-w64: compiladas com GCC 15.1.0 x64, acompanhadas das bibliotecas dinâmicas de runtime (libgcc_s_seh-1.dll, libstdc++-6.dll, libwinpthread-1.dll) cobertas pela GNU GPLv3 com GCC Runtime Library Exception versão 3.1.
+
+6. PRIVACIDADE, ZERO TELEMETRIA E CONTATO
+   - O aplicativo opera integralmente offline, mantendo config.json, language.json, eula_consent.json e logs locais apenas em %LOCALAPPDATA%\CompressionManager\.
+   - Para pedidos de código-fonte sob LGPL/AGPLv3 ou dúvidas de licenciamento:
+     Fernando Nillsson Cidade — E-mail: linceu_lighthouse@outlook.com

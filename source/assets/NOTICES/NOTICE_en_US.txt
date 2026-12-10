@@ -1,0 +1,52 @@
+THIRD-PARTY NOTICES AND ATTRIBUTIONS — COMPRESSION MANAGER
+Version 2026.12.1.0, December 1, 2026
+
+This document details the primary licensing of COMPRESSION MANAGER and all third-party libraries, compiler runtimes, and external compression engines integrated or invoked by the C++23 and Qt 6.12.0 application, fulfilling GNU AGPLv3, GNU LGPLv3 (including Section 4 shared library replacement and debugging exceptions), GNU LGPLv2.1+ (including written corresponding source offer), BSD licenses, and upstream attribution notices.
+
+1. COMPRESSION MANAGER (ASYMMETRIC / HYBRID MODEL)
+   Copyright (C) 2025-2026 Fernando Nillsson Cidade. All rights reserved.
+   Official Repository: https://github.com/fernandoncidade/Compression_Manager_cpp
+   - Open Source Codebase (GitHub): Licensed under the GNU Affero General Public License version 3 (GNU AGPLv3, SPDX: AGPL-3.0-only — see LICENSE and LICENSES\GNU AFFERO GENERAL PUBLIC LICENSE Version 3.txt).
+   - Official Package / Microsoft Store (Standard Edition) / Author Installers: Distributed free of charge under the Official EULA (EULA\EULA_en_US - Compression Manager.txt — superseding SALT under ADA Section 4.i) and CLC (CLC\CLC_en_US - Compression Manager.txt).
+   - "AS IS" & Legal Safeguard: Free auxiliary desktop utility provided "AS IS", leaving independent backups and integrity verification ('t') upon the user, without excluding liability for willful misconduct (Brazilian Civil Code Art. 392), mandatory consumer law, or EU Directive 2024/2853 Art. 15 where applicable.
+
+2. QT APPLICATION FRAMEWORK (C++ / WIDGETS — GNU LGPLv3 SECTION 4 COMPLIANCE)
+   Version: 6.12.0
+   Copyright (C) The Qt Company Ltd. and contributors.
+   License: GNU Lesser General Public License version 3 (GNU LGPLv3 — see LICENSES\GNU LESSER GENERAL PUBLIC LICENSE Version 3.txt and GPL Version 3.txt).
+   Source code and official licensing: https://www.qt.io/licensing and https://code.qt.io/
+   Dynamic Library Modification, Replacement & Debugging under LGPLv3 Section 4:
+   - Qt libraries used by the application (Qt6Core.dll, Qt6Gui.dll, Qt6Widgets.dll and plugins under plugins\platforms\, plugins\styles\, and plugins\imageformats\) are deployed as shared dynamic libraries (DLLs).
+   - Pursuant explicitly to GNU LGPLv3 Sections 4(d)(1) and 4(e) and preserved in the Official EULA, users retain the freedom to modify, replace these dynamic libraries with Qt 6.12.0 ABI-compatible builds, and debug those modifications. For MSIX packages protected by uap10:PackageIntegrity, rebuilding or repackaging may be performed directly from the open AGPL-3.0-only source repository on GitHub.
+
+3. 7-ZIP 26.06 (EXTERNAL PROCESS AGGREGATION VIA QPROCESS — AGPLv3 SECTION 5 & LGPL v2.1+)
+   Copyright (C) 1999-2026 Igor Pavlov.
+   External binaries and library invoked strictly as a separate process via QProcess (mere aggregation under GNU AGPLv3 Section 5, zero in-memory linking): 7zG.exe, 7z.exe, and 7z.dll (under plugins\7Z\ or standard system installation).
+   Official 7-Zip licensing (see LICENSES\License.txt and plugins\7Z\License.txt):
+   - 7z.dll: GNU LGPL v2.1+ as main license for most of the code, with specific modules under BSD 3-Clause, BSD 2-Clause, and the upstream unRAR usage restriction.
+   - Other 7-Zip files: GNU LGPL v2.1+.
+   Corresponding Source Code Offer (GNU LGPL v2.1+ — Version 26.06):
+   - Official corresponding source code: https://www.7-zip.org/download.html and https://sourceforge.net/projects/sevenzip/files/7-Zip/26.06/
+   - Written offer (valid for 3 years from binary distribution): upon request to linceu_lighthouse@outlook.com, the complete corresponding source code for redistributed LGPL libraries will be provided on a physical medium or via electronic transfer for no charge beyond physical distribution cost.
+   Additional credits within 7-Zip code:
+   - Igor Pavlov — primary author of 7-Zip (GNU LGPL v2.1+, BSD-2-Clause, BSD-3-Clause).
+   - Apple Inc. — LZFSE decompressor code (BSD 3-Clause).
+   - Facebook Inc. — ZSTD decompressor reference code (BSD 3-Clause).
+   - Yann Collet — XXH64 hashing code (BSD 2-Clause).
+   - Alexander Roshal — unRAR decompression code (subject to upstream restriction prohibiting recreation of the proprietary RAR compression algorithm).
+
+4. WINRAR (EXTERNAL ENGINE — PERSONAL LOCAL FULL EDITION BUILDS ONLY)
+   Copyright (C) Alexander Roshal / win.rar GmbH.
+   Strict Edition Segregation:
+   - In the Standard Edition (ENABLE_RAR_SUPPORT=0 — sole edition published on the Microsoft Store), NO WinRAR files, binaries, or RAR references are included.
+   - In the Full Edition (ENABLE_RAR_SUPPORT=1 — strictly for personal/local builds by users holding their own WinRAR license and never published on the Microsoft Store), the application locally invokes WinRAR.exe solely when the user triggers RAR archiving operations.
+   - No personal license or registration key (rarreg.key) is ever bundled in this repository, its distributions, or its installers.
+
+5. COMPILER RUNTIMES & WINDOWS PLATFORM (MSVC / MINGW-W64 / WINDOWS SDK)
+   - MSVC Distributions: compiled with Microsoft Visual C++ 14.52.37025 and Windows SDK 10.0.28000.0 using clean app-local CRT deployment of the essential Microsoft.VC145.CRT DLLs (msvcp140.dll, msvcp140_1.dll, msvcp140_2.dll, vcruntime140.dll, vcruntime140_1.dll) without embedding vc_redist.x64.exe.
+   - MinGW-w64 Distributions: compiled with GCC 15.1.0 x64 alongside dynamic compiler runtime DLLs (libgcc_s_seh-1.dll, libstdc++-6.dll, libwinpthread-1.dll) covered by GNU GPLv3 with the GCC Runtime Library Exception version 3.1.
+
+6. PRIVACY, ZERO TELEMETRY AND CONTACT
+   - Runs strictly offline, storing config.json, language.json, eula_consent.json, and execution logs exclusively in %LOCALAPPDATA%\CompressionManager\.
+   - For source code requests under LGPL/AGPLv3 or licensing inquiries:
+     Fernando Nillsson Cidade — Email: linceu_lighthouse@outlook.com
